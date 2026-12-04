@@ -25,7 +25,7 @@ node analyze.mjs --fetch    # downloads fresh data first
 - Code: MIT (see LICENSE).
 - Data keeps its original license, stated in each lab's README:
   - Indeed Hiring Lab data: CC BY 4.0, Indeed Hiring Lab.
-  - Stack Overflow Developer Survey data: Open Database License (ODbL 1.0). The extract in `frontend-backend-2026/data` is a derived database shared under ODbL 1.0.
+  - Stack Overflow Developer Survey data: Open Database License (ODbL 1.0). The extract in `frontend-backend-2027/data` is a derived database shared under ODbL 1.0.
 
 ## Found a mistake?
 
