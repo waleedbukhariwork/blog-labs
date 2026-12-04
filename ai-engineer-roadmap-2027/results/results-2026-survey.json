@@ -1,0 +1,299 @@
+{
+  "generatedAt": "2026-12-04T19:27:43.996Z",
+  "node": "v22.23.4",
+  "source": "Stack Overflow Developer Survey 2026 (30,903 valid responses, fielded June 23 to August 5, 2026). ODbL 1.0.",
+  "population": "Creates code as primary part of job; employed or self-employed. aiRoles = 'AI/ML engineer' + 'Developer, AI apps or physical AI'. otherDevelopers = every other 'Developer, ...' role.",
+  "counts": {
+    "aiRoles": 464,
+    "otherDevelopers": 12327
+  },
+  "aiRoleSplit": {
+    "AI/ML engineer": 321,
+    "Developer, AI apps or physical AI": 143
+  },
+  "experience": {
+    "aiRoles": {
+      "workExpAnswered": 449,
+      "workExpMedianYears": 9,
+      "workExp5PlusPct": 71.3,
+      "workExp10PlusPct": 48.8,
+      "yearsCodeAnswered": 449,
+      "yearsCodeMedian": 14
+    },
+    "otherDevelopers": {
+      "workExpAnswered": 12198,
+      "workExpMedianYears": 11,
+      "workExp5PlusPct": 81.5,
+      "workExp10PlusPct": 59.4,
+      "yearsCodeAnswered": 12175,
+      "yearsCodeMedian": 15
+    }
+  },
+  "languages": {
+    "aiRoles": {
+      "answered": 232,
+      "top": [
+        {
+          "name": "Python",
+          "pct": 91.8
+        },
+        {
+          "name": "SQL",
+          "pct": 61.6
+        },
+        {
+          "name": "Bash/Shell (all shells)",
+          "pct": 56.9
+        },
+        {
+          "name": "JavaScript",
+          "pct": 55.2
+        },
+        {
+          "name": "HTML/CSS",
+          "pct": 49.6
+        },
+        {
+          "name": "TypeScript",
+          "pct": 46.6
+        },
+        {
+          "name": "C++",
+          "pct": 29.7
+        },
+        {
+          "name": "Rust",
+          "pct": 25
+        },
+        {
+          "name": "C",
+          "pct": 21.6
+        },
+        {
+          "name": "Go",
+          "pct": 21.6
+        }
+      ]
+    },
+    "otherDevelopers": {
+      "answered": 6842,
+      "top": [
+        {
+          "name": "JavaScript",
+          "pct": 67.2
+        },
+        {
+          "name": "SQL",
+          "pct": 63.4
+        },
+        {
+          "name": "HTML/CSS",
+          "pct": 61.3
+        },
+        {
+          "name": "TypeScript",
+          "pct": 51.4
+        },
+        {
+          "name": "Bash/Shell (all shells)",
+          "pct": 49.7
+        },
+        {
+          "name": "Python",
+          "pct": 49.5
+        },
+        {
+          "name": "C#",
+          "pct": 31.5
+        },
+        {
+          "name": "Java",
+          "pct": 27.1
+        },
+        {
+          "name": "PowerShell",
+          "pct": 24.4
+        },
+        {
+          "name": "C++",
+          "pct": 20.7
+        }
+      ]
+    }
+  },
+  "databases": {
+    "aiRoles": {
+      "answered": 211,
+      "top": [
+        {
+          "name": "PostgreSQL",
+          "pct": 73.9
+        },
+        {
+          "name": "SQLite",
+          "pct": 52.1
+        },
+        {
+          "name": "Redis",
+          "pct": 38.9
+        },
+        {
+          "name": "MySQL",
+          "pct": 32.2
+        },
+        {
+          "name": "MongoDB",
+          "pct": 28
+        },
+        {
+          "name": "Elasticsearch",
+          "pct": 20.9
+        }
+      ]
+    },
+    "otherDevelopers": {
+      "answered": 6218,
+      "top": [
+        {
+          "name": "PostgreSQL",
+          "pct": 58.5
+        },
+        {
+          "name": "SQLite",
+          "pct": 39.4
+        },
+        {
+          "name": "MySQL",
+          "pct": 34.5
+        },
+        {
+          "name": "Redis",
+          "pct": 30.9
+        },
+        {
+          "name": "Microsoft SQL Server",
+          "pct": 29.1
+        },
+        {
+          "name": "MariaDB",
+          "pct": 19.5
+        }
+      ]
+    }
+  },
+  "aiTools": {
+    "aiRoles": {
+      "aiSelectAnswered": 286,
+      "usesAgentsOrWorkflowsPct": 51.7,
+      "orchestrationAnswered": 163,
+      "observabilityAnswered": 125,
+      "orchestrationAnsweredPctOfGroup": 35.1,
+      "observabilityAnsweredPctOfGroup": 26.9
+    },
+    "otherDevelopers": {
+      "aiSelectAnswered": 8383,
+      "usesAgentsOrWorkflowsPct": 27.5,
+      "orchestrationAnswered": 1346,
+      "observabilityAnswered": 585,
+      "orchestrationAnsweredPctOfGroup": 10.9,
+      "observabilityAnsweredPctOfGroup": 4.7
+    }
+  },
+  "orchestrationToolsAiRoles": {
+    "answered": 163,
+    "top": [
+      {
+        "name": "LangChain",
+        "pct": 67.5
+      },
+      {
+        "name": "LangGraph",
+        "pct": 55.2
+      },
+      {
+        "name": "OpenAI Agents SDK",
+        "pct": 39.9
+      },
+      {
+        "name": "Pydantic AI",
+        "pct": 30.7
+      },
+      {
+        "name": "Google ADK",
+        "pct": 23.9
+      },
+      {
+        "name": "Terminal Use",
+        "pct": 19
+      }
+    ]
+  },
+  "observabilityToolsAiRoles": {
+    "answered": 125,
+    "top": [
+      {
+        "name": "MLflow",
+        "pct": 42.4
+      },
+      {
+        "name": "LangSmith",
+        "pct": 37.6
+      },
+      {
+        "name": "Langfuse",
+        "pct": 36.8
+      },
+      {
+        "name": "Sentry",
+        "pct": 23.2
+      },
+      {
+        "name": "Weights & Biases",
+        "pct": 23.2
+      },
+      {
+        "name": "Arize AI",
+        "pct": 15.2
+      }
+    ]
+  },
+  "pay": {
+    "aiRoles": {
+      "all": {
+        "n": 269,
+        "medianUSD": 92526
+      },
+      "0-4 years": {
+        "n": 60,
+        "medianUSD": 45721.5
+      },
+      "5-9 years": {
+        "n": 67,
+        "medianUSD": 93098
+      },
+      "10+ years": {
+        "n": 141,
+        "medianUSD": 116020
+      }
+    },
+    "otherDevelopers": {
+      "all": {
+        "n": 7572,
+        "medianUSD": 79610
+      },
+      "0-4 years": {
+        "n": 1203,
+        "medianUSD": 38347
+      },
+      "5-9 years": {
+        "n": 1682,
+        "medianUSD": 64143
+      },
+      "10+ years": {
+        "n": 4661,
+        "medianUSD": 96669
+      }
+    }
+  },
+  "notes": "Medians only. Do not quote cells with n < 100. Tool counts are usage, not quality."
+}
