@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-12-04T18:38:53.411Z",
+  "node": "v22.23.4",
+  "platform": "darwin arm64",
+  "source": "Indeed Hiring Lab, github.com/hiring-lab/job_postings_tracker (CC BY 4.0). Index: seasonally adjusted, 7-day trailing average, Feb 1 2020 = 100.",
+  "softwareDevelopment": {
+    "latest": {
+      "date": "2026-11-13",
+      "value": 81.71
+    },
+    "vsFeb2020Pct": -18.3,
+    "yearAgo": {
+      "date": "2025-11-13",
+      "value": 66.22
+    },
+    "vsYearAgoPct": 23.4,
+    "peak": {
+      "date": "2022-02-28",
+      "value": 233.82
+    },
+    "lowSince2022": {
+      "date": "2025-05-17",
+      "value": 61.1
+    },
+    "latestVsLowPct": 33.7,
+    "latestVsPeakPct": -65.1
+  },
+  "allUSPostings": {
+    "latest": {
+      "date": "2026-11-13",
+      "value": 106.23
+    },
+    "vsFeb2020Pct": 6.2,
+    "yearAgo": {
+      "date": "2025-11-13",
+      "value": 101.12
+    },
+    "vsYearAgoPct": 5.1,
+    "peak": {
+      "date": "2022-03-31",
+      "value": 161.15
+    },
+    "lowSince2022": {
+      "date": "2026-06-02",
+      "value": 99.98
+    },
+    "latestVsLowPct": 6.3,
+    "latestVsPeakPct": -34.1
+  },
+  "softwareRelativeToAll": {
+    "today": 0.769,
+    "feb2020": 1,
+    "note": "software index / all-postings index; below 1 means software lags the overall market vs Feb 2020"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "generatedAt": "2026-12-04T18:58:58.528Z",
+  "node": "v22.23.4",
+  "source": "Stack Overflow Developer Survey 2026 (30,903 valid responses, fielded June 23 to August 5, 2026). ODbL 1.0.",
+  "population": "CodeMain = creates code as primary part of job; Employment = Employed or independent contractor/freelancer/self-employed",
+  "counts": {
+    "allRows": 30903,
+    "professionals": 20220,
+    "inThreeRoles": 9938
+  },
+  "roleMix": {
+    "back-end": {
+      "n": 3022,
+      "shareOfThreePct": 30.4
+    },
+    "front-end": {
+      "n": 760,
+      "shareOfThreePct": 7.6
+    },
+    "full-stack": {
+      "n": 6156,
+      "shareOfThreePct": 61.9
+    }
+  },
+  "payByRole": {
+    "back-end": {
+      "all": {
+        "n": 1908,
+        "medianUSD": 83751
+      },
+      "0-4 years": {
+        "n": 271,
+        "medianUSD": 35256
+      },
+      "5-9 years": {
+        "n": 406,
+        "medianUSD": 65847.5
+      },
+      "10+ years": {
+        "n": 1228,
+        "medianUSD": 101487
+      },
+      "us": {
+        "n": 351,
+        "medianUSD": 180000
+      }
+    },
+    "front-end": {
+      "all": {
+        "n": 448,
+        "medianUSD": 69039
+      },
+      "0-4 years": {
+        "n": 83,
+        "medianUSD": 14188
+      },
+      "5-9 years": {
+        "n": 115,
+        "medianUSD": 60000
+      },
+      "10+ years": {
+        "n": 249,
+        "medianUSD": 93257
+      },
+      "us": {
+        "n": 89,
+        "medianUSD": 150000
+      }
+    },
+    "full-stack": {
+      "all": {
+        "n": 3744,
+        "medianUSD": 78157.5
+      },
+      "0-4 years": {
+        "n": 593,
+        "medianUSD": 37010
+      },
+      "5-9 years": {
+        "n": 855,
+        "medianUSD": 64825
+      },
+      "10+ years": {
+        "n": 2276,
+        "medianUSD": 94553
+      },
+      "us": {
+        "n": 957,
+        "medianUSD": 140000
+      }
+    }
+  },
+  "payNote": "ConvertedCompYearly (yearly USD as converted by Stack Overflow); medians; cells with n < 100 should not be quoted",
+  "aiByRole": {
+    "back-end": {
+      "aiSelectAnswered": 2044,
+      "usesAnyAIPct": 89.6,
+      "usesAgentsOrWorkflowsPct": 29.6,
+      "learnAIAnswered": 3020,
+      "learnedAIInLastYearPct": 85
+    },
+    "front-end": {
+      "aiSelectAnswered": 458,
+      "usesAnyAIPct": 92.1,
+      "usesAgentsOrWorkflowsPct": 29,
+      "learnAIAnswered": 760,
+      "learnedAIInLastYearPct": 83.8
+    },
+    "full-stack": {
+      "aiSelectAnswered": 4185,
+      "usesAnyAIPct": 88,
+      "usesAgentsOrWorkflowsPct": 29,
+      "learnAIAnswered": 6153,
+      "learnedAIInLastYearPct": 83.6
+    }
+  },
+  "aiTrustAllProfessionals": {
+    "answered": 10180,
+    "I trust it when I can easily verify the output": {
+      "n": 4931,
+      "pct": 48.4
+    },
+    "I trust it for many tasks, but not important work decisions": {
+      "n": 1666,
+      "pct": 16.4
+    },
+    "I trust it for low-risk work tasks only": {
+      "n": 1566,
+      "pct": 15.4
+    },
+    "I do not trust it for most work tasks": {
+      "n": 1289,
+      "pct": 12.7
+    },
+    "I trust it for many tasks, including important work decisions": {
+      "n": 698,
+      "pct": 6.9
+    },
+    "Not sure / I do not use AI tools": {
+      "n": 30,
+      "pct": 0.3
+    }
+  },
+  "aiAnswerCheckAllProfessionals": {
+    "answered": 9397,
+    "Run it locally": {
+      "n": 7381,
+      "pct": 78.5
+    },
+    "Compare against codebase context": {
+      "n": 6402,
+      "pct": 68.1
+    },
+    "Inspect tests/security implications": {
+      "n": 5175,
+      "pct": 55.1
+    },
+    "Read official docs": {
+      "n": 3591,
+      "pct": 38.2
+    },
+    "Search Stack Overflow": {
+      "n": 1017,
+      "pct": 10.8
+    },
+    "Use as-is": {
+      "n": 837,
+      "pct": 8.9
+    },
+    "Ask a coworker": {
+      "n": 620,
+      "pct": 6.6
+    },
+    "I do not use AI tools.": {
+      "n": 107,
+      "pct": 1.1
+    }
+  }
+}
