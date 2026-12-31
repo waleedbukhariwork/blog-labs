@@ -10,6 +10,7 @@ Every number in an article that comes from a lab can be recomputed here. Each la
 | [frontend-backend-2027](frontend-backend-2027) | [Frontend vs Backend for 2027: What 30,903 Developers Report](https://waleedbukhari.com/blog/frontend-vs-backend-2027) | Stack Overflow Developer Survey 2026 (ODbL 1.0) |
 | [ai-engineer-roadmap-2027](ai-engineer-roadmap-2027) | [AI Engineer Roadmap 2027: Eight Stages With a Checkpoint for Each](https://waleedbukhari.com/blog/ai-engineer-roadmap-2027) | Stack Overflow Developer Survey 2026 (ODbL 1.0) |
 | [node-latency](node-latency) | [Diagnosing Slow Node.js APIs: Event Loop, Database, and p95](https://waleedbukhari.com/blog/diagnosing-slow-nodejs-apis) | Synthetic, created by the lab |
+| [webhook-inbox](webhook-inbox) | [Webhook Retries Without Duplicate Side Effects in Node.js](https://waleedbukhari.com/blog/webhook-retries-without-duplicate-side-effects) | Synthetic, created by the lab |
 
 ## Run a lab
 

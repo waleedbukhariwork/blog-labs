@@ -1,0 +1,11 @@
+{
+  "name": "webhook-inbox-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test webhook-inbox.test.mjs"
+  },
+  "dependencies": {
+    "pg": "8.16.3"
+  }
+}
