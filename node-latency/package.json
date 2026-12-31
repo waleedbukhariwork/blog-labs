@@ -1,0 +1,8 @@
+{
+  "name": "node-latency-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node run.mjs"
+  }
+}
