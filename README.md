@@ -12,6 +12,7 @@ Every number in an article that comes from a lab can be recomputed here. Each la
 | [node-latency](node-latency) | [Diagnosing Slow Node.js APIs: Event Loop, Database, and p95](https://waleedbukhari.com/blog/diagnosing-slow-nodejs-apis) | Synthetic, created by the lab |
 | [webhook-inbox](webhook-inbox) | [Webhook Retries Without Duplicate Side Effects in Node.js](https://waleedbukhari.com/blog/webhook-retries-without-duplicate-side-effects) | Synthetic, created by the lab |
 | [integration-retry](integration-retry) | [Reliable Third-Party Integrations: Timeouts, Backoff, and Reconciliation](https://waleedbukhari.com/blog/reliable-third-party-integrations) | Synthetic, created by the lab |
+| [postgres-migration-lock](postgres-migration-lock) | [PostgreSQL Schema Migrations for SaaS Without Downtime](https://waleedbukhari.com/blog/postgresql-schema-migrations-without-downtime) | Synthetic, created by the lab |
 
 ## Run a lab
 
