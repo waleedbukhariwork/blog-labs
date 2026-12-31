@@ -1,0 +1,8 @@
+{
+  "name": "integration-retry-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types retry-policy.ts && node run.mjs"
+  }
+}
