@@ -12,7 +12,14 @@ Every number in an article that comes from a lab can be recomputed here. Each la
 
 ## Run a lab
 
-Node.js 18 or later. No dependencies.
+Each lab's README has its commands. What you need:
+
+- `job-market-2027`, `frontend-backend-2027`, `ai-engineer-roadmap-2027`: Node.js 18 or later. No dependencies.
+- `node-latency`, `integration-retry`: Node.js 24. No dependencies.
+- `webhook-inbox`: Node.js 24, `npm install`, and an empty PostgreSQL 16 or 17 database.
+- `postgres-migration-lock`: Bash, `psql`, and an empty PostgreSQL 16 or 17 database.
+
+For example:
 
 ```bash
 cd job-market-2027
